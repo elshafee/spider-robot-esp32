@@ -1,0 +1,111 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="960" viewBox="0 0 1400 960">
+<rect width="1400" height="960" fill="#fff"/>
+<text x="700" y="50" font-family="Helvetica,Arial,sans-serif" font-size="32" fill="#1e293b" text-anchor="middle" font-weight="bold">Spider robot wiring</text>
+<rect x="80" y="120" width="260" height="420" rx="12" fill="#f1f5f9" stroke="#1e293b" stroke-width="2.5"/>
+<text x="210" y="160" font-family="Helvetica,Arial,sans-serif" font-size="22" fill="#1e293b" text-anchor="middle" font-weight="bold">ESP32 DevKit</text>
+<text x="210" y="186" font-family="Helvetica,Arial,sans-serif" font-size="15" fill="#64748b" text-anchor="middle">ESP32-WROOM-32</text>
+<text x="210" y="488" font-family="Helvetica,Arial,sans-serif" font-size="15" fill="#64748b" text-anchor="middle">Powered by USB (5V)</text>
+<rect x="620" y="120" width="280" height="440" rx="12" fill="#e0f2fe" stroke="#1e293b" stroke-width="2.5"/>
+<text x="760" y="160" font-family="Helvetica,Arial,sans-serif" font-size="22" fill="#1e293b" text-anchor="middle" font-weight="bold">PCA9685</text>
+<text x="760" y="184" font-family="Helvetica,Arial,sans-serif" font-size="15" fill="#64748b" text-anchor="middle">servo driver (0x40)</text>
+<polyline points="340,240 620,240" fill="none" stroke="#dc2626" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="340" cy="240" r="7" fill="#dc2626" stroke="#fff" stroke-width="2"/>
+<circle cx="620" cy="240" r="7" fill="#dc2626" stroke="#fff" stroke-width="2"/>
+<text x="324" y="246" font-family="Helvetica,Arial,sans-serif" font-size="18" fill="#1e293b" text-anchor="end" font-weight="bold">3V3</text>
+<text x="636" y="246" font-family="Helvetica,Arial,sans-serif" font-size="18" fill="#1e293b" text-anchor="start" font-weight="bold">VCC</text>
+<text x="480" y="230" font-family="Helvetica,Arial,sans-serif" font-size="14" fill="#475569" text-anchor="middle">3.3V logic power</text>
+<polyline points="340,300 620,300" fill="none" stroke="#111827" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="340" cy="300" r="7" fill="#111827" stroke="#fff" stroke-width="2"/>
+<circle cx="620" cy="300" r="7" fill="#111827" stroke="#fff" stroke-width="2"/>
+<text x="324" y="306" font-family="Helvetica,Arial,sans-serif" font-size="18" fill="#1e293b" text-anchor="end" font-weight="bold">GND</text>
+<text x="636" y="306" font-family="Helvetica,Arial,sans-serif" font-size="18" fill="#1e293b" text-anchor="start" font-weight="bold">GND</text>
+<text x="480" y="290" font-family="Helvetica,Arial,sans-serif" font-size="14" fill="#475569" text-anchor="middle">ground</text>
+<polyline points="340,360 620,360" fill="none" stroke="#16a34a" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="340" cy="360" r="7" fill="#16a34a" stroke="#fff" stroke-width="2"/>
+<circle cx="620" cy="360" r="7" fill="#16a34a" stroke="#fff" stroke-width="2"/>
+<text x="324" y="366" font-family="Helvetica,Arial,sans-serif" font-size="18" fill="#1e293b" text-anchor="end" font-weight="bold">GPIO21</text>
+<text x="636" y="366" font-family="Helvetica,Arial,sans-serif" font-size="18" fill="#1e293b" text-anchor="start" font-weight="bold">SDA</text>
+<text x="480" y="350" font-family="Helvetica,Arial,sans-serif" font-size="14" fill="#475569" text-anchor="middle">data</text>
+<polyline points="340,420 620,420" fill="none" stroke="#ea580c" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="340" cy="420" r="7" fill="#ea580c" stroke="#fff" stroke-width="2"/>
+<circle cx="620" cy="420" r="7" fill="#ea580c" stroke="#fff" stroke-width="2"/>
+<text x="324" y="426" font-family="Helvetica,Arial,sans-serif" font-size="18" fill="#1e293b" text-anchor="end" font-weight="bold">GPIO22</text>
+<text x="636" y="426" font-family="Helvetica,Arial,sans-serif" font-size="18" fill="#1e293b" text-anchor="start" font-weight="bold">SCL</text>
+<text x="480" y="410" font-family="Helvetica,Arial,sans-serif" font-size="14" fill="#475569" text-anchor="middle">clock</text>
+<text x="480" y="470" font-family="Helvetica,Arial,sans-serif" font-size="15" fill="#dc2626" text-anchor="middle" font-weight="bold">Do not connect V+ to the ESP32</text>
+<polyline points="900,152 1060,152" fill="none" stroke="#2563eb" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="900" cy="152" r="6" fill="#2563eb" stroke="#fff" stroke-width="2"/>
+<text x="886" y="158" font-family="Helvetica,Arial,sans-serif" font-size="16" fill="#1e293b" text-anchor="end" font-weight="bold">CH0</text>
+<rect x="1060" y="132" width="260" height="40" rx="8" fill="#eff6ff" stroke="#2563eb" stroke-width="2"/>
+<text x="1190" y="158" font-family="Helvetica,Arial,sans-serif" font-size="16" fill="#1e293b" text-anchor="middle">Front right hip servo</text>
+<polyline points="900,204 1060,204" fill="none" stroke="#2563eb" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="900" cy="204" r="6" fill="#2563eb" stroke="#fff" stroke-width="2"/>
+<text x="886" y="210" font-family="Helvetica,Arial,sans-serif" font-size="16" fill="#1e293b" text-anchor="end" font-weight="bold">CH1</text>
+<rect x="1060" y="184" width="260" height="40" rx="8" fill="#eff6ff" stroke="#2563eb" stroke-width="2"/>
+<text x="1190" y="210" font-family="Helvetica,Arial,sans-serif" font-size="16" fill="#1e293b" text-anchor="middle">Rear right hip servo</text>
+<polyline points="900,256 1060,256" fill="none" stroke="#2563eb" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="900" cy="256" r="6" fill="#2563eb" stroke="#fff" stroke-width="2"/>
+<text x="886" y="262" font-family="Helvetica,Arial,sans-serif" font-size="16" fill="#1e293b" text-anchor="end" font-weight="bold">CH2</text>
+<rect x="1060" y="236" width="260" height="40" rx="8" fill="#eff6ff" stroke="#2563eb" stroke-width="2"/>
+<text x="1190" y="262" font-family="Helvetica,Arial,sans-serif" font-size="16" fill="#1e293b" text-anchor="middle">Front left hip servo</text>
+<polyline points="900,308 1060,308" fill="none" stroke="#2563eb" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="900" cy="308" r="6" fill="#2563eb" stroke="#fff" stroke-width="2"/>
+<text x="886" y="314" font-family="Helvetica,Arial,sans-serif" font-size="16" fill="#1e293b" text-anchor="end" font-weight="bold">CH3</text>
+<rect x="1060" y="288" width="260" height="40" rx="8" fill="#eff6ff" stroke="#2563eb" stroke-width="2"/>
+<text x="1190" y="314" font-family="Helvetica,Arial,sans-serif" font-size="16" fill="#1e293b" text-anchor="middle">Rear left hip servo</text>
+<polyline points="900,360 1060,360" fill="none" stroke="#db2777" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="900" cy="360" r="6" fill="#db2777" stroke="#fff" stroke-width="2"/>
+<text x="886" y="366" font-family="Helvetica,Arial,sans-serif" font-size="16" fill="#1e293b" text-anchor="end" font-weight="bold">CH4</text>
+<rect x="1060" y="340" width="260" height="40" rx="8" fill="#fdf2f8" stroke="#db2777" stroke-width="2"/>
+<text x="1190" y="366" font-family="Helvetica,Arial,sans-serif" font-size="16" fill="#1e293b" text-anchor="middle">Front right knee servo</text>
+<polyline points="900,412 1060,412" fill="none" stroke="#db2777" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="900" cy="412" r="6" fill="#db2777" stroke="#fff" stroke-width="2"/>
+<text x="886" y="418" font-family="Helvetica,Arial,sans-serif" font-size="16" fill="#1e293b" text-anchor="end" font-weight="bold">CH5</text>
+<rect x="1060" y="392" width="260" height="40" rx="8" fill="#fdf2f8" stroke="#db2777" stroke-width="2"/>
+<text x="1190" y="418" font-family="Helvetica,Arial,sans-serif" font-size="16" fill="#1e293b" text-anchor="middle">Rear right knee servo</text>
+<polyline points="900,464 1060,464" fill="none" stroke="#db2777" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="900" cy="464" r="6" fill="#db2777" stroke="#fff" stroke-width="2"/>
+<text x="886" y="470" font-family="Helvetica,Arial,sans-serif" font-size="16" fill="#1e293b" text-anchor="end" font-weight="bold">CH6</text>
+<rect x="1060" y="444" width="260" height="40" rx="8" fill="#fdf2f8" stroke="#db2777" stroke-width="2"/>
+<text x="1190" y="470" font-family="Helvetica,Arial,sans-serif" font-size="16" fill="#1e293b" text-anchor="middle">Front left knee servo</text>
+<polyline points="900,516 1060,516" fill="none" stroke="#db2777" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="900" cy="516" r="6" fill="#db2777" stroke="#fff" stroke-width="2"/>
+<text x="886" y="522" font-family="Helvetica,Arial,sans-serif" font-size="16" fill="#1e293b" text-anchor="end" font-weight="bold">CH7</text>
+<rect x="1060" y="496" width="260" height="40" rx="8" fill="#fdf2f8" stroke="#db2777" stroke-width="2"/>
+<text x="1190" y="522" font-family="Helvetica,Arial,sans-serif" font-size="16" fill="#1e293b" text-anchor="middle">Rear left knee servo</text>
+<text x="700" y="548" font-family="Helvetica,Arial,sans-serif" font-size="17" fill="#1e293b" text-anchor="middle" font-weight="bold">V+</text>
+<text x="820" y="548" font-family="Helvetica,Arial,sans-serif" font-size="17" fill="#1e293b" text-anchor="middle" font-weight="bold">GND</text>
+<rect x="620" y="720" width="280" height="140" rx="12" fill="#fef9c3" stroke="#1e293b" stroke-width="2.5"/>
+<text x="760" y="806" font-family="Helvetica,Arial,sans-serif" font-size="20" fill="#1e293b" text-anchor="middle" font-weight="bold">Step-down converter</text>
+<text x="760" y="832" font-family="Helvetica,Arial,sans-serif" font-size="15" fill="#dc2626" text-anchor="middle" font-weight="bold">set output to 5-6V first</text>
+<polyline points="700,560 700,720" fill="none" stroke="#dc2626" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="820,560 820,720" fill="none" stroke="#111827" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="700" cy="560" r="8" fill="#dc2626" stroke="#fff" stroke-width="2"/>
+<circle cx="700" cy="720" r="8" fill="#dc2626" stroke="#fff" stroke-width="2"/>
+<circle cx="820" cy="560" r="8" fill="#111827" stroke="#fff" stroke-width="2"/>
+<circle cx="820" cy="720" r="8" fill="#111827" stroke="#fff" stroke-width="2"/>
+<text x="700" y="746" font-family="Helvetica,Arial,sans-serif" font-size="15" fill="#1e293b" text-anchor="middle" font-weight="bold">OUT+</text>
+<text x="820" y="746" font-family="Helvetica,Arial,sans-serif" font-size="15" fill="#1e293b" text-anchor="middle" font-weight="bold">OUT-</text>
+<text x="836" y="645" font-family="Helvetica,Arial,sans-serif" font-size="15" fill="#475569" text-anchor="start">5-6V servo power</text>
+<rect x="80" y="720" width="260" height="140" rx="12" fill="#dcfce7" stroke="#1e293b" stroke-width="2.5"/>
+<text x="200" y="785" font-family="Helvetica,Arial,sans-serif" font-size="20" fill="#1e293b" text-anchor="middle" font-weight="bold">Battery / DC supply</text>
+<text x="200" y="811" font-family="Helvetica,Arial,sans-serif" font-size="14" fill="#64748b" text-anchor="middle">within converter input range</text>
+<polyline points="340,760 430,760" fill="none" stroke="#dc2626" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="530,760 620,760" fill="none" stroke="#dc2626" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="430" y="738" width="100" height="44" rx="12" fill="#fff" stroke="#1e293b" stroke-width="2.5"/>
+<text x="480" y="766" font-family="Helvetica,Arial,sans-serif" font-size="17" fill="#1e293b" text-anchor="middle" font-weight="bold">Switch</text>
+<polyline points="340,825 620,825" fill="none" stroke="#111827" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="340" cy="760" r="8" fill="#dc2626" stroke="#fff" stroke-width="2"/>
+<circle cx="340" cy="825" r="8" fill="#111827" stroke="#fff" stroke-width="2"/>
+<circle cx="620" cy="760" r="8" fill="#dc2626" stroke="#fff" stroke-width="2"/>
+<circle cx="620" cy="825" r="8" fill="#111827" stroke="#fff" stroke-width="2"/>
+<text x="326" y="766" font-family="Helvetica,Arial,sans-serif" font-size="20" fill="#1e293b" text-anchor="end" font-weight="bold">+</text>
+<text x="326" y="831" font-family="Helvetica,Arial,sans-serif" font-size="20" fill="#1e293b" text-anchor="end" font-weight="bold">-</text>
+<text x="634" y="766" font-family="Helvetica,Arial,sans-serif" font-size="15" fill="#1e293b" text-anchor="start" font-weight="bold">IN+</text>
+<text x="634" y="831" font-family="Helvetica,Arial,sans-serif" font-size="15" fill="#1e293b" text-anchor="start" font-weight="bold">IN-</text>
+<text x="1190" y="630" font-family="Helvetica,Arial,sans-serif" font-size="18" fill="#1e293b" text-anchor="middle" font-weight="bold">Servo plugs</text>
+<text x="1190" y="658" font-family="Helvetica,Arial,sans-serif" font-size="16" fill="#ea580c" text-anchor="middle">orange = signal (PWM)</text>
+<text x="1190" y="682" font-family="Helvetica,Arial,sans-serif" font-size="16" fill="#dc2626" text-anchor="middle">red = V+</text>
+<text x="1190" y="706" font-family="Helvetica,Arial,sans-serif" font-size="16" fill="#78350f" text-anchor="middle">brown = GND</text>
+<text x="700" y="915" font-family="Helvetica,Arial,sans-serif" font-size="17" fill="#475569" text-anchor="middle">Pin order differs between boards: follow the printed labels. Switch all power off before moving any wire.</text>
+</svg>

@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="1130" viewBox="0 0 1200 1130">
+<rect width="1200" height="1130" fill="#fff"/>
+<text x="600" y="48" font-family="Helvetica,Arial,sans-serif" font-size="30" fill="#1e293b" text-anchor="middle" font-weight="bold">Servo channel map (view from above)</text>
+<polygon points="600,75 575,115 625,115" fill="#1e293b"/>
+<text x="600" y="142" font-family="Helvetica,Arial,sans-serif" font-size="20" fill="#1e293b" text-anchor="middle" font-weight="bold">FRONT</text>
+<rect x="430" y="170" width="340" height="470" rx="40" fill="#f1f5f9" stroke="#1e293b" stroke-width="2.5"/>
+<text x="600" y="378" font-family="Helvetica,Arial,sans-serif" font-size="18" fill="#64748b" text-anchor="middle">PCA9685 + ESP32</text>
+<polyline points="720,230 950,230" fill="none" stroke="#94a3b8" stroke-width="34" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="950,230 1035,230" fill="none" stroke="#f9a8d4" stroke-width="22" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="720" cy="230" r="42" fill="#2563eb" stroke="#fff" stroke-width="2"/>
+<text x="720" y="237" font-family="Helvetica,Arial,sans-serif" font-size="21" fill="#fff" text-anchor="middle" font-weight="bold">CH0</text>
+<circle cx="950" cy="230" r="42" fill="#db2777" stroke="#fff" stroke-width="2"/>
+<text x="950" y="237" font-family="Helvetica,Arial,sans-serif" font-size="21" fill="#fff" text-anchor="middle" font-weight="bold">CH4</text>
+<text x="835.0" y="168" font-family="Helvetica,Arial,sans-serif" font-size="20" fill="#1e293b" text-anchor="middle" font-weight="bold">Front right</text>
+<text x="740" y="298" font-family="Helvetica,Arial,sans-serif" font-size="16" fill="#2563eb" text-anchor="middle" font-weight="bold">hip</text>
+<text x="950" y="298" font-family="Helvetica,Arial,sans-serif" font-size="16" fill="#db2777" text-anchor="middle" font-weight="bold">knee</text>
+<polyline points="720,540 950,540" fill="none" stroke="#94a3b8" stroke-width="34" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="950,540 1035,540" fill="none" stroke="#f9a8d4" stroke-width="22" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="720" cy="540" r="42" fill="#2563eb" stroke="#fff" stroke-width="2"/>
+<text x="720" y="547" font-family="Helvetica,Arial,sans-serif" font-size="21" fill="#fff" text-anchor="middle" font-weight="bold">CH1</text>
+<circle cx="950" cy="540" r="42" fill="#db2777" stroke="#fff" stroke-width="2"/>
+<text x="950" y="547" font-family="Helvetica,Arial,sans-serif" font-size="21" fill="#fff" text-anchor="middle" font-weight="bold">CH5</text>
+<text x="835.0" y="478" font-family="Helvetica,Arial,sans-serif" font-size="20" fill="#1e293b" text-anchor="middle" font-weight="bold">Rear right</text>
+<text x="740" y="608" font-family="Helvetica,Arial,sans-serif" font-size="16" fill="#2563eb" text-anchor="middle" font-weight="bold">hip</text>
+<text x="950" y="608" font-family="Helvetica,Arial,sans-serif" font-size="16" fill="#db2777" text-anchor="middle" font-weight="bold">knee</text>
+<polyline points="480,230 250,230" fill="none" stroke="#94a3b8" stroke-width="34" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="250,230 165,230" fill="none" stroke="#f9a8d4" stroke-width="22" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="480" cy="230" r="42" fill="#2563eb" stroke="#fff" stroke-width="2"/>
+<text x="480" y="237" font-family="Helvetica,Arial,sans-serif" font-size="21" fill="#fff" text-anchor="middle" font-weight="bold">CH2</text>
+<circle cx="250" cy="230" r="42" fill="#db2777" stroke="#fff" stroke-width="2"/>
+<text x="250" y="237" font-family="Helvetica,Arial,sans-serif" font-size="21" fill="#fff" text-anchor="middle" font-weight="bold">CH6</text>
+<text x="365.0" y="168" font-family="Helvetica,Arial,sans-serif" font-size="20" fill="#1e293b" text-anchor="middle" font-weight="bold">Front left</text>
+<text x="460" y="298" font-family="Helvetica,Arial,sans-serif" font-size="16" fill="#2563eb" text-anchor="middle" font-weight="bold">hip</text>
+<text x="250" y="298" font-family="Helvetica,Arial,sans-serif" font-size="16" fill="#db2777" text-anchor="middle" font-weight="bold">knee</text>
+<polyline points="480,540 250,540" fill="none" stroke="#94a3b8" stroke-width="34" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="250,540 165,540" fill="none" stroke="#f9a8d4" stroke-width="22" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="480" cy="540" r="42" fill="#2563eb" stroke="#fff" stroke-width="2"/>
+<text x="480" y="547" font-family="Helvetica,Arial,sans-serif" font-size="21" fill="#fff" text-anchor="middle" font-weight="bold">CH3</text>
+<circle cx="250" cy="540" r="42" fill="#db2777" stroke="#fff" stroke-width="2"/>
+<text x="250" y="547" font-family="Helvetica,Arial,sans-serif" font-size="21" fill="#fff" text-anchor="middle" font-weight="bold">CH7</text>
+<text x="365.0" y="478" font-family="Helvetica,Arial,sans-serif" font-size="20" fill="#1e293b" text-anchor="middle" font-weight="bold">Rear left</text>
+<text x="460" y="608" font-family="Helvetica,Arial,sans-serif" font-size="16" fill="#2563eb" text-anchor="middle" font-weight="bold">hip</text>
+<text x="250" y="608" font-family="Helvetica,Arial,sans-serif" font-size="16" fill="#db2777" text-anchor="middle" font-weight="bold">knee</text>
+<text x="80" y="392" font-family="Helvetica,Arial,sans-serif" font-size="18" fill="#64748b" text-anchor="start">Robot's left</text>
+<text x="1120" y="392" font-family="Helvetica,Arial,sans-serif" font-size="18" fill="#64748b" text-anchor="end">Robot's right</text>
+<polyline points="60,670 1140,670" fill="none" stroke="#cbd5e1" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="600" y="712" font-family="Helvetica,Arial,sans-serif" font-size="24" fill="#1e293b" text-anchor="middle" font-weight="bold">Knee angles (side view, right leg)</text>
+<polyline points="80,850 230,850" fill="none" stroke="#94a3b8" stroke-width="26" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="230,850 230,975" fill="none" stroke="#cbd5e1" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="7 7"/>
+<polyline points="230,850 230.0,975.0" fill="none" stroke="#f472b6" stroke-width="20" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="230" cy="850" r="22" fill="#db2777" stroke="#fff" stroke-width="2"/>
+<text x="125" y="822" font-family="Helvetica,Arial,sans-serif" font-size="15" fill="#64748b" text-anchor="middle">hip arm</text>
+<text x="230" y="1020" font-family="Helvetica,Arial,sans-serif" font-size="20" fill="#1e293b" text-anchor="middle" font-weight="bold">Home / Stand: 90°</text>
+<polyline points="450,850 600,850" fill="none" stroke="#94a3b8" stroke-width="26" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="600,850 600,975" fill="none" stroke="#cbd5e1" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="7 7"/>
+<polyline points="600,850 671.6970545438808,952.3940055361239" fill="none" stroke="#f472b6" stroke-width="20" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="600" cy="850" r="22" fill="#db2777" stroke="#fff" stroke-width="2"/>
+<text x="495" y="822" font-family="Helvetica,Arial,sans-serif" font-size="15" fill="#64748b" text-anchor="middle">hip arm</text>
+<text x="600" y="1020" font-family="Helvetica,Arial,sans-serif" font-size="20" fill="#1e293b" text-anchor="middle" font-weight="bold">Step lift: 125°</text>
+<polyline points="820,850 970,850" fill="none" stroke="#94a3b8" stroke-width="26" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="970,850 970,975" fill="none" stroke="#cbd5e1" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="7 7"/>
+<polyline points="970,850 1090.7407282861336,882.3523806378151" fill="none" stroke="#f472b6" stroke-width="20" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="970" cy="850" r="22" fill="#db2777" stroke="#fff" stroke-width="2"/>
+<text x="865" y="822" font-family="Helvetica,Arial,sans-serif" font-size="15" fill="#64748b" text-anchor="middle">hip arm</text>
+<text x="970" y="1020" font-family="Helvetica,Arial,sans-serif" font-size="20" fill="#1e293b" text-anchor="middle" font-weight="bold">Sleep: 165°</text>
+<text x="600" y="1062" font-family="Helvetica,Arial,sans-serif" font-size="18" fill="#1e293b" text-anchor="middle">At home, all 8 servos are at 90° and every foot points at the ground.</text>
+<text x="600" y="1094" font-family="Helvetica,Arial,sans-serif" font-size="18" fill="#475569" text-anchor="middle">Channels 2, 3, 6 and 7 (left side) are reversed in the code.</text>
+</svg>
