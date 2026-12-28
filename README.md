@@ -92,7 +92,3 @@ Near the top of `spider_phone_drive.ino`:
 | Servos don't move | 5-6V at V+, and that Stand was pressed |
 | Robot stops and the servos go off | Servo supply too weak, or a loose wire |
 | Upload fails | Close Serial Monitor, or hold BOOT while uploading |
-
-## Credits
-
-The walking steps, channel layout and servo calibration come from an existing spider robot sketch, which is not included here.
